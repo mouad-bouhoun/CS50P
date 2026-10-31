@@ -1,8 +1,13 @@
-name = input("What is your name? ")
+name = input("What's your name? ")
 
-if name == "Harry" or name == "Hermione" or name == "Ron":
-    print("You are in Gryffindor!")
-elif name == "Draco":
-    print("You are in Slytherin!")
-else:
-    print("who?")
+match name:
+    case "Harry":
+        print("Gryffindor")
+    case "Hermione":
+        print("Gryffindor")
+    case "Ron":
+        print("Gryffindor")
+    case "Draco":
+        print("Slytherin")
+    case _:
+        print("Who?")
