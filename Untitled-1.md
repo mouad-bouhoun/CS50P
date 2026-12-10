@@ -1,3 +1,6 @@
+لتعديل هذا الملف فقط.
+git add Untitled-1.md ; git commit -m "."
+
 تشغيل الملف:
 python cat.py
 
