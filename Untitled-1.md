@@ -1,6 +1,9 @@
 تشغيل الملف:
 python cat.py
 
+للدخول إلى مجلد ما
+cd "2. Loops"
+
 الحفظ في Git محلياً (سطر واحد في PowerShell):
 git add cat.py ; git commit -m ""
 
