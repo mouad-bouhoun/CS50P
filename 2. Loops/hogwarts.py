@@ -11,4 +11,4 @@ students = {
 #print (students ["Draco"] )
 
 for student in students:
-    print(student, students[student], sep=", ")
+    print(student, students[student], sep="\n", end="\n\n")
