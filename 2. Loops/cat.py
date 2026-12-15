@@ -3,7 +3,7 @@
 #    print("meow")
 #    i += 1
 
-#for i in range(3):
+#for _ in range(3):
 #    print("meow")
 
 #print("meow\n" * 3, end="")
