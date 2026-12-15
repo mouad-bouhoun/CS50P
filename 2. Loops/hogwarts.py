@@ -1,4 +1,4 @@
 students = ["Hermione", "Harry", "Ron"]
 
-for S in students:
-    print(S)
+for i in range(len(students)):
+    print(i+1, students[i])
